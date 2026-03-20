@@ -1,0 +1,27 @@
+# 秘密鍵・環境変数（絶対にコミットしない）
+.env
+*.env.local
+*.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ログ
+*.log
+logs/
+
+# 一時ファイル
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Node.js（将来的にスクリプトを追加する場合）
+node_modules/
